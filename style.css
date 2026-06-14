@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 95vh;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+img{
+    width: 400px;
+    height: 400px;
+    margin: 0px 20px;
+    border-radius: 20px;
+    padding: 5px;
+    border: 1px solid blueviolet;
+    transition: 0.3s;
+}
+img:hover{
+    background-color: blueviolet;
+    scale: 1.05;
+}
+
+div p{
+    font-weight: bold;
+    color: black;
+}
+
+footer p {
+    font-style: italic;
+}
+
+footer p a{
+    font-style: normal;
+    color: black;
+}

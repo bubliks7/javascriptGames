@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    color: white;
+}
+
+#board{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: #0000009e;
+    border-radius: 8px;
+    margin: 25px;
+}
+
+.field{
+    background-color: rgba(255, 255, 255, 0.158);
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgb(178, 178, 178);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+.field:hover{
+    scale: 1.1;
+}
+.field:active{
+    scale: 0.9;
+}
+
+button{
+    padding: 10px 30px;
+    border-radius: 10px;
+    background-color: rgb(47, 0, 255);
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 0 20px 0;
+    transition: 0.3s;
+}
+button:hover{
+    scale: 1.1;
+    background-color: rgb(0, 98, 255);
+    box-shadow: 0px 10px 13px -7px rgb(0, 0, 0);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.winners{
+    border: 2px solid rgba(211, 208, 208, 0.485);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+}
+
+.winners span{
+    padding: 15px 40px;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.winners span:nth-child(even){
+    border-left: 2px solid rgba(211, 208, 208, 0.485);
+    border-right: 2px solid rgba(211, 208, 208, 0.485);
+}
+
+.warning{
+    font-weight: bold;
+    font-size: 25px;
+    color: rgb(137, 0, 0);
+}
+
+p #whatTurn{
+    color: #000c8e;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.resultInfo{
+    margin: 5px 0 20px 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+hr{
+    margin: 5px;
+}
